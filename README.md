@@ -2,148 +2,144 @@
 
 # Sudeep Ravichandran
 
-### Detection Engineering · AI Security Research · Open Source
+**Security Engineering · Detection & Response · AI Agent Security**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sudeep72-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sudeep72)
-[![Portfolio](https://img.shields.io/badge/Portfolio-sudeepdev.netlify.app-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://sudeepdev.netlify.app)
-[![Email](https://img.shields.io/badge/Email-sudeep7217@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sudeep7217@gmail.com)
-[![Twitter](https://img.shields.io/badge/Twitter-@sudeep15765761-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/sudeep15765761)
-[![Profile Views](https://komarev.com/ghpvc/?username=Sudeep72&color=0A66C2&style=flat-square&label=profile+views)](https://github.com/Sudeep72)
+Building security systems across infrastructure, detection pipelines, and autonomous AI agents.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=netlify&logoColor=white)](https://sudeepdev.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sudeep72)
+[![Email](https://img.shields.io/badge/Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sudeep7217@gmail.com)
 
 </div>
 
----
+## About
 
-## whoami
+I build security tooling at the intersection of detection engineering, machine learning, and AI security. My work spans detection-as-code, security telemetry, behavioral anomaly detection, and defensive controls for tool-enabled AI agents.
 
-```python
-sudeep = {
-    "role"     : "MS Cybersecurity @ Indiana University Bloomington  |  GPA: 4.0",
-    "focus"    : ["Detection Engineering", "AI Security Research", "SIEM/SOC Tooling"],
-    "research" : [
-        "LogREx  - LLM + Knowledge Graph Log Anomaly Detection  (Springer LNNS 2025)",
-        "PCMedIR - Privacy-Preserving Medical Image Retrieval   (Springer LNNS 2024)",
-    ],
-    "building" : "Open-source security tools that bridge ML research and real-world detection",
-    "target"   : "Detection Engineer / AI Security Researcher - 2027 (OPT eligible)",
-}
-```
+I am pursuing an M.S. in Cybersecurity Risk Management at Indiana University Bloomington (GPA: 4.0), conducting AI agent security research at Aspire Lab, and contributing to open-source security infrastructure.
 
----
+## Engineering Focus
 
-## Featured Projects
+| Domain | Areas of work |
+| :--- | :--- |
+| Detection & Response | Detection-as-code, Sigma, event correlation, MITRE ATT&CK, SIEM engineering |
+| AI Security | Indirect prompt injection, agent trust boundaries, tool permissions, defense evaluation |
+| Security Infrastructure | Authentication, network security, sandboxing, security automation |
+| Applied ML | Behavioral analytics, anomaly detection, explainability, knowledge graphs |
+| Security Research | Experimental evaluation, reproducible testing, security risk management |
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Open Source
 
-### 🛡️ [NanoSIEM](https://github.com/Sudeep72/nanosiem)
-**Production-grade open-source SIEM &nbsp;·&nbsp; Apr – Jun 2026**
+[![OpenShell](https://img.shields.io/badge/OpenShell-Contributor-76B900?style=flat-square&logo=github&logoColor=white)](https://github.com/ai-openshell)
 
-- Custom Sigma rule AST parser - 17 rules, 56% MITRE ATT&CK coverage
-- Sliding-window kill chain correlator detecting 6 multi-stage attack patterns
-- Isolation Forest ML scorer + SHAP-style XAI attribution
-- Gemini 2.5 Flash reasoning layer for real-time SOC analyst explanations
-- 9-tab React dashboard: live WebSocket, Threat Map, Attack Replay forensics
-- **485 tests · Zero paid APIs**
+Contributing to the OpenShell ecosystem, with a focus on secure AI agent infrastructure, Python SDK development, and sandboxed execution environments.
 
-`Python` `FastAPI` `React` `Sigma` `scikit-learn` `Gemini 2.5` `STIX 2.1`
+| Project | Technical Focus |
+| :--- | :--- |
+| [OpenShell](https://github.com/ai-openshell/openshell) | Secure agent infrastructure and runtime isolation |
+| [OpenShell Python SDK](https://github.com/ai-openshell/sdk-python) | SDK development, authentication, and documentation |
 
-</td>
-<td width="50%" valign="top">
+**Selected Contributions:** [Pull Request #85](https://github.com/ai-openshell/sdk-python/pull/85)
 
-### 🔬 [ZeroSight](https://github.com/Sudeep72/zerosight)
-**Behavioral Anomaly Detection for Zero-Day Exploits &nbsp;·&nbsp; Mar – Apr 2026**
+**Current Interests:** Agent sandboxing, identity and access management, runtime security, and policy enforcement.
 
-- Dual-model: Isolation Forest (unsupervised) + Random Forest (18-class supervised)
-- 19,950 CICIDS2017 flows - **89.9% F1 · 94.4% macro recall**
-- SHAP-style per-flow explainability on every alert
-- Browser-native zero-upload PCAP parser, validated on live Firefox traffic
+## Selected Engineering Projects
 
-`Python` `FastAPI` `scikit-learn` `JavaScript` `Wireshark` `CICIDS2017`
+### [AgentSec](https://github.com/Sudeep72/AgentSec)
+**AI Agent Security · Adversarial Evaluation · Defense-in-Depth**
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+Research framework for evaluating indirect prompt injection against tool-enabled AI agents.
 
-### 🔐 [SecureZone](https://github.com/Sudeep72/securezone)
-**7-Layer Network Security Platform &nbsp;·&nbsp; Aug – Dec 2025**
+- Evaluates visible content, hidden DOM/CSS content, and metadata-based injection.
+- Implements eight defensive controls, including untrusted-content isolation, tool permissions, confirmation gates, and output validation.
+- Compares untreated and layered defense configurations using synthetic secrets and canary monitoring.
 
-- Ensemble ML: Isolation Forest + MLP + DBSCAN
-- SSL/TLS inspection, DNS security, UEBA, threat intelligence correlation
-- **91.2% detection accuracy · 8.2% FPR · < 0.4 ms SDN response latency**
+`Python` · `LLM Security` · `Agent Security` · `Adversarial Testing`
 
-`Python` `Flask` `scikit-learn` `Linux` `SDN`
+### [NanoSIEM](https://github.com/Sudeep72/nanosiem)
+**Detection Engineering · Security Analytics · SOC Tooling**
 
-</td>
-<td width="50%" valign="top">
+Open-source SIEM integrating rule-based detection, behavioral analytics, and analyst-facing explanations.
 
-### 📄 [LogREx](https://github.com/Sudeep72/logrex)
-**LLM + Knowledge Graph Log Anomaly Detection &nbsp;·&nbsp; Research**
+- Custom Sigma AST parser with 17 detection rules and MITRE ATT&CK mapping.
+- Sliding-window correlation for six multi-stage attack patterns.
+- Isolation Forest anomaly scoring and feature-level attribution.
+- Real-time WebSocket dashboard, attack replay, and LLM-assisted alert explanations.
+- **485 tests.**
 
-- **F1: 0.867** - beats DeepLog (0.814) and LogRobust (0.852)
-- 90% accurate anomaly explanations via ROUGE, BLEU, BERTScore
-- Published: **Springer LNNS · CIS 2025**
+`Python` · `FastAPI` · `React` · `Sigma` · `STIX 2.1` · `scikit-learn`
 
-`Python` `LLMs` `Knowledge Graphs` `scikit-learn`
+### [ZeroSight](https://github.com/Sudeep72/zerosight)
+**Network Detection · Behavioral Analytics · Explainable ML**
 
-</td>
-</tr>
-</table>
+Network-flow analysis platform combining unsupervised anomaly detection and supervised attack classification.
 
----
+- Evaluated on 19,950 CICIDS2017 flows: **89.9% F1 and 94.4% macro recall**.
+- Isolation Forest and 18-class Random Forest models.
+- Per-flow explainability and browser-native PCAP parsing without server uploads.
 
-## Research Publications
+`Python` · `FastAPI` · `scikit-learn` · `JavaScript` · `PCAP`
 
-| Paper | Venue | Key Result |
-|---|---|---|
-| **LogREx** - LLM & Knowledge Graph Log Anomaly Detection | Springer LNNS · CIS 2025 | F1: 0.867 |
-| **PCMedIR** - Privacy-Preserving Cross-Modal Medical Image Retrieval | Springer LNNS Vol. 1374 · ICCIS 2024 | 90% precision (text→image) |
+### [SecureZone](https://github.com/Sudeep72/securezone)
+**Network Security · Threat Detection · Automated Response**
 
----
+Multi-layer network security platform combining SSL/TLS inspection, DNS security, UEBA, threat intelligence, and SDN-based response.
 
-## Stack
+- Ensemble detection using Isolation Forest, MLP, and DBSCAN.
+- Reported evaluation: **91.2% detection accuracy, 8.2% FPR, and sub-0.4 ms SDN response latency**.
 
-```
-Detection    │ Sigma Rules · MITRE ATT&CK · STIX 2.1 · Splunk · Snort · NanoSIEM
-Offensive    │ Kali Linux · Burp Suite · Metasploit · Wireshark · Nmap · OWASP ZAP
-AI / ML      │ scikit-learn · Isolation Forest · Random Forest · LLM Reasoning · Gemini 2.5
-Dev          │ Python · FastAPI · React · JavaScript · C · C++ · Java
-Cloud        │ AWS · Azure · MongoDB · PostgreSQL · MySQL
-Frameworks   │ NIST CSF · OWASP Top 10 · Zero Trust · MITRE ATT&CK
-```
+`Python` · `Flask` · `Linux` · `SDN` · `scikit-learn`
 
----
+## Research & Publications
 
-## GitHub Stats
+| Research | Publication | Selected result |
+| :--- | :--- | :--- |
+| [LogREx](https://github.com/Sudeep72/logrex) — LLM and knowledge graph-based log anomaly detection | Springer LNNS · CIS 2025 | F1: **0.867**, compared with DeepLog (0.814) and LogRobust (0.852) |
+| PCMedIR — Privacy-preserving cross-modal medical image retrieval | Springer LNNS, Vol. 1374 · ICCIS 2024 | Approximately **90%** text-to-image retrieval precision |
+
+**Current research:** Security evaluation of autonomous AI agents, indirect prompt injection, and layered defenses at Aspire Lab, Indiana University.
+
+## Applied Cybersecurity
+
+**IU Cybersecurity Clinic — Critical Infrastructure Security**
+
+Academic clinic engagement supporting water and wastewater utility cybersecurity, including incident response planning, OT/ICS risk assessment, and tabletop exercise development for PLC and SCADA compromise scenarios.
+
+## Technical Stack
+
+| Category | Technologies |
+| :--- | :--- |
+| Languages | Python, JavaScript, C, C++, Java |
+| Security | Sigma, Splunk, Snort, Wireshark, Nmap, Burp Suite, Metasploit, OWASP ZAP |
+| AI & ML | LLMs, scikit-learn, Isolation Forest, Random Forest, knowledge graphs |
+| Engineering | FastAPI, Flask, React, Git, Linux |
+| Infrastructure & Data | AWS, Azure, PostgreSQL, MySQL, MongoDB |
+| Standards & Frameworks | MITRE ATT&CK, STIX 2.1, NIST CSF, OWASP Top 10, Zero Trust |
+
+## GitHub Activity
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sudeep72&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github)
-&nbsp;&nbsp;
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sudeep72&layout=compact&theme=github_dark&hide_border=true&langs_count=8)
+[![Contribution Activity](https://github-readme-activity-graph.vercel.app/graph?username=Sudeep72&theme=github-compact&hide_border=true&area=true)](https://github.com/Sudeep72)
 
 </div>
 
-<div align="center">
+## Education & Credentials
 
-![Streak](https://streak-stats.demolab.com?user=Sudeep72&theme=github-dark-blue&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)
-
-</div>
-
----
-
-## Certifications
-
-- 🎓 **Google Cybersecurity Specialization** - Google (2023)
-- 🔒 **Fundamentals of Computer Network Security** - University of Colorado (2023)
-- 🤖 **GenAI 101 Certified Pathway** - Indiana University Bloomington (2025)
+- **Indiana University Bloomington** — M.S. Cybersecurity Risk Management, expected May 2027
+- **College of Engineering, Guindy, Anna University** — B.E. Computer Science and Engineering
+- Google Cybersecurity Specialization · 2023
+- Fundamentals of Computer Network Security, University of Colorado · 2023
+- GenAI 101 Certified Pathway, Indiana University Bloomington · 2025
 
 ---
 
 <div align="center">
 
-*Open to Detection Engineering and AI Security Research roles - 2027*
+**Interested in building secure, observable, and resilient systems.**
+
+Open to Security Engineering, Detection & Response, and AI Security opportunities for 2027.
+
+[Portfolio](https://sudeepdev.netlify.app) · [LinkedIn](https://linkedin.com/in/sudeep72) · [Contact](mailto:sudeep7217@gmail.com)
 
 </div>
