@@ -4,7 +4,7 @@
 
 I build security tools and research defensive systems across AI agents, network infrastructure, and security operations.
 
-Currently pursuing an M.S. in Cybersecurity Risk Management at Indiana University Bloomington and conducting AI agent security research at Aspire Lab.
+Currently pursuing an M.S. in Cybersecurity Risk Management at Indiana University Bloomington and conducting AI agent security research at ASPIRE Lab.
 
 [Portfolio](https://sudeepdev.netlify.app) · [LinkedIn](https://linkedin.com/in/sudeep72) · [Email](mailto:sudeep7217@gmail.com)
 
@@ -19,7 +19,9 @@ Currently pursuing an M.S. in Cybersecurity Risk Management at Indiana Universit
 
 [![OpenShell](https://img.shields.io/badge/OpenShell-Contributor-76B900?style=flat-square&logo=github&logoColor=white)](https://github.com/ai-openshell)
 
-Contributing to the OpenShell ecosystem, with interests in secure agent infrastructure, Python SDKs, authentication, and sandboxed execution.
+Upstream contributor to OpenShell (secure agent infrastructure):
+- Merged implementation: [sdk-python PR #100](https://github.com/ai-openshell/sdk-python/pull/100) fixed OIDC token refresh dropping configured gateway scopes, with shared scope parsing and regression tests.
+- Review and Linux testing: validated Docker and Podman runtime changes (sandbox lifecycle, cleanup, gateway recovery) for merged [openshell PR #6491](https://github.com/ai-openshell/openshell/pull/6491).
 
 ## Selected Projects
 
@@ -34,7 +36,7 @@ Contributing to the OpenShell ecosystem, with interests in secure agent infrastr
 
 - **LogREx:** LLM and knowledge graph-based log anomaly detection. Springer LNNS, CIS 2025.
 - **PCMedIR:** Privacy-preserving cross-modal medical image retrieval. Springer LNNS, ICCIS 2024.
-- **Ongoing Research:** AI agent security, indirect prompt injection, and defense-in-depth at Aspire Lab.
+- **Ongoing Research:** AI agent security, indirect prompt injection, and defense-in-depth at ASPIRE Lab.
 
 ## Technologies
 
