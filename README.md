@@ -28,9 +28,10 @@ Upstream contributor to OpenShell (secure agent infrastructure):
 | Project | Description |
 | :--- | :--- |
 | [AgentSec](https://github.com/Sudeep72/AgentSec) | Adversarial evaluation and layered defenses for autonomous AI agents |
-| [NanoSIEM](https://github.com/Sudeep72/nanosiem) | Detection-as-code, event correlation, and AI-assisted security analytics |
+| [NanoSIEM](https://github.com/Sudeep72/nano-siem) | Detection-as-code, event correlation, and AI-assisted security analytics |
+| [NanoVault](https://github.com/Sudeep72/nano-vault) | Secure secrets management, encrypted credential storage, and MCP integration for AI agents |
 | [ZeroSight](https://github.com/Sudeep72/zerosight) | Explainable network anomaly detection and behavioral analytics |
-| [SecureZone](https://github.com/Sudeep72/securezone) | Multi-layer network security and automated threat response |
+| [SecureZone](https://github.com/Sudeep72/SecureZone_SNS_Project) | Multi-layer network security and automated threat response |
 
 ## Research
 
