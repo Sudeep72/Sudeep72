@@ -17,7 +17,7 @@ Currently pursuing an M.S. in Cybersecurity Risk Management at Indiana Universit
 
 ## Open Source Contributions
 
-[![OpenShell](https://img.shields.io/badge/OpenShell-Contributor-76B900?style=flat-square&logo=github&logoColor=white)](https://github.com/ai-openshell) [![NVIDIA](https://img.shields.io/badge/NVIDIA-OpenShell-76B900?style=flat-square&logo=nvidia&logoColor=white)](https://github.com/ai-openshell)
+[![OpenShell](https://img.shields.io/badge/NVIDIA_OpenShell-Contributor-76B900?style=flat-square&logo=nvidia&logoColor=white)](https://github.com/ai-openshell)
 
 External contributor to [OpenShell](https://github.com/ai-openshell/openshell), a runtime for running autonomous AI agents safely and privately. Each change below was reviewed and merged by project maintainers.
 
